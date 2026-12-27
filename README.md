@@ -6,6 +6,7 @@ Daily AI news digests compiled automatically by a scheduled Claude Code task. Ea
 
 | Date | Digest |
 |------|--------|
+| 2026-12-27 | [AI Digest — 2026-12-27](ai-digest-2026-12-27.md) |
 | 2026-12-26 | [AI Digest — 2026-12-26](ai-digest-2026-12-26.md) |
 | 2026-12-25 | [AI Digest — 2026-12-25](ai-digest-2026-12-25.md) |
 | 2026-12-24 | [AI Digest — 2026-12-24](ai-digest-2026-12-24.md) |
